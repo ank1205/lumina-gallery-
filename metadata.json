@@ -1,0 +1,8 @@
+
+{
+  "name": "Lumina Gallery",
+  "description": "A high-fidelity photo gallery application featuring smart categorization, album management, and AI-powered photo description capabilities using Gemini.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
